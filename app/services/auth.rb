@@ -2,6 +2,7 @@ class Auth
   ALGORITHM = 'HS256'.freeze
 
   def self.decode(token)
+    token = token.strip if token.respond_to?(:strip)
     JWT.decode(token,
                auth_secret,
                true,
