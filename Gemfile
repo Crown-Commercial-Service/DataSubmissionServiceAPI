@@ -24,7 +24,7 @@ gem 'jsonapi-rails'
 
 gem 'jquery-rails', '>= 4.6.1'
 
-gem 'jwt', '~> 2.2'
+gem 'jwt', '~> 3.2.0'
 
 gem 'mutex_m', '~> 0.3.0'
 
