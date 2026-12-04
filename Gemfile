@@ -35,7 +35,7 @@ gem 'pg', '>= 0.18', '< 2.0'
 gem 'puma', '~> 7.2.1'
 
 # Audit log
-gem 'rails_event_store', '~> 2.18', '>= 2.18.0'
+gem 'rails_event_store', '~> 2.19.1'
 
 # Markdown parser
 gem 'redcarpet', '~> 3.6'
