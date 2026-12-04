@@ -67,7 +67,7 @@ gem 'lograge', '>= 0.15.0'
 # gem 'skylight', '~> 6.0', '>= 6.0.0'
 
 gem 'rubocop', '>= 1.66.0'
-gem 'rubocop-rails', '~> 2.34', '>= 2.34.0'
+gem 'rubocop-rails', '~> 2.35.0'
 
 gem 'progress_bar', require: false
 
