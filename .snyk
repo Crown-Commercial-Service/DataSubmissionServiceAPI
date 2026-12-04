@@ -1,0 +1,40 @@
+# Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
+version: v1.25.1
+# ignores vulnerabilities until expiry date; change duration by modifying expiry date
+ignore:
+  SNYK-RUBY-LLHTTP-1734684:
+    - '*':
+        reason: >-
+          False positive: Ruby llhttp 0.6.2 bundles patched C llhttp; used only
+          as outbound HTTP client to Workday
+        expires: 2027-01-03T16:38:00.309Z
+        created: 2026-12-04T16:38:00.311Z
+  SNYK-RUBY-LLHTTP-1734688:
+    - '*':
+        reason: >-
+          False positive: Ruby llhttp 0.6.2 bundles patched C llhttp; used only
+          as outbound HTTP client to Workday
+        expires: 2027-01-03T16:38:02.710Z
+        created: 2026-12-04T16:38:02.736Z
+  SNYK-RUBY-LLHTTP-2946426:
+    - '*':
+        reason: >-
+          False positive: Ruby llhttp 0.6.2 bundles patched C llhttp; used only
+          as outbound HTTP client to Workday
+        expires: 2027-01-03T16:38:05.091Z
+        created: 2026-12-04T16:38:05.116Z
+  SNYK-RUBY-LLHTTP-2946721:
+    - '*':
+        reason: >-
+          False positive: Ruby llhttp 0.6.2 bundles patched C llhttp; used only
+          as outbound HTTP client to Workday
+        expires: 2027-01-03T16:38:07.582Z
+        created: 2026-12-04T16:38:07.608Z
+  SNYK-RUBY-LLHTTP-2946725:
+    - '*':
+        reason: >-
+          False positive: Ruby llhttp 0.6.2 bundles patched C llhttp; used only
+          as outbound HTTP client to Workday
+        expires: 2027-01-03T16:38:09.908Z
+        created: 2026-12-04T16:38:09.935Z
+patch: {}
