@@ -1,1 +1,1 @@
-class UserSignedIn < RailsEventStore::Event; end
+class UserSignedIn < RubyEventStore::Event; end
