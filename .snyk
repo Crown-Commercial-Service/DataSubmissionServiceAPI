@@ -37,4 +37,18 @@ ignore:
           as outbound HTTP client to Workday
         expires: 2027-01-03T16:38:09.908Z
         created: 2026-12-04T16:38:09.935Z
+  'snyk:lic:rubygems:llhttp:MPL-2.0':
+    - '*':
+        reason: >-
+          Weak copyleft (MPL-2.0) acceptable for server-side API; library
+          unmodified
+        expires: 2027-01-05T17:04:59.911Z
+        created: 2026-12-06T17:04:59.918Z
+  'snyk:lic:rubygems:sidekiq:LGPL-3.0':
+    - '*':
+        reason: >-
+          Weak copyleft (LGPL-3.0) acceptable for server-side API; library
+          unmodified
+        expires: 2027-01-05T17:05:05.819Z
+        created: 2026-12-06T17:05:05.825Z
 patch: {}
