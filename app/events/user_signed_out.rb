@@ -1,1 +1,1 @@
-class UserSignedOut < RailsEventStore::Event; end
+class UserSignedOut < RubyEventStore::Event; end
