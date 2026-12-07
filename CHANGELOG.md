@@ -2,7 +2,7 @@
 
 ## [release-180] - 2026-11-23
 
-- NRMI-451: critical fix and various minor upgrades
+- NRMI-451: critical fix and various minor upgrades 
 - [Snyk] Security upgrade ruby from 3.4.9-alpine to 3.4.13-alpine 
 
 ## [release-179] - 2026-10-05
