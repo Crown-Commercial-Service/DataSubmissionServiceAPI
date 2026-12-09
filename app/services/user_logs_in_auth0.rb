@@ -13,7 +13,7 @@ class UserLogsInAuth0
       q: query,
       per_page: 5,
       sort: 'date:-1'
-    ).to_a
+    ).take(5)
   end
 
   private

@@ -35,13 +35,13 @@ gem 'pg', '>= 0.18', '< 2.0'
 gem 'puma', '~> 7.2.1'
 
 # Audit log
-gem 'rails_event_store', '~> 2.18', '>= 2.18.0'
+gem 'rails_event_store', '~> 2.19.1'
 
 # Markdown parser
 gem 'redcarpet', '~> 3.6'
 
 # Auth0
-gem 'auth0', '~> 6.0.0', require: false
+gem 'auth0', '~> 6.1.0', require: false
 
 # Google Login
 gem 'omniauth-google-oauth2', '>= 1.2.3'
@@ -67,7 +67,7 @@ gem 'lograge', '>= 0.15.0'
 # gem 'skylight', '~> 6.0', '>= 6.0.0'
 
 gem 'rubocop', '>= 1.66.0'
-gem 'rubocop-rails', '~> 2.34', '>= 2.34.0'
+gem 'rubocop-rails', '~> 2.35.0'
 
 gem 'progress_bar', require: false
 
@@ -92,7 +92,7 @@ gem 'rubyXL', '~> 3.4', '>= 3.4.28'
 gem 'lolsoap', '>= 0.11.0', require: false
 gem 'akami', '>= 1.3.2', require: false
 # gem 'http', '>= 5.2.0'
-gem 'http', '5.3.1'
+gem 'http', '6.0.4'
 
 # Used for FDL testing (see FDL::Validations::Test)
 gem 'hashdiff', require: false

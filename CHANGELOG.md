@@ -1,8 +1,18 @@
 # Change Log
 
+## [release-181] - 2026-12-07
+
+- NRMI-453: Upgrade auth0@5.20.0 to auth0@6.1.0
+- NRMI-454: Upgrade jwt@2.10.2 to jwt@3.2.0
+- NRMI-455: Upgrade puma@6.4.3 to puma@7.2.4
+- NRMI-478: Upgrade http@5.3.1 to http@6.0.4 and various other upgrades:
+  * Upgrade lograge@0.15.1 to lograge@0.16.0
+  * Upgrade rails_event_store@2.18.0 to rails_event_store@2.19.3
+  * Upgrade rubocop-rails@2.34.3 to rubocop-rails@2.35.5
+
 ## [release-180] - 2026-11-23
 
-- NRMI-451: critical fix and various minor upgrades
+- NRMI-451: critical fix and various minor upgrades 
 - [Snyk] Security upgrade ruby from 3.4.9-alpine to 3.4.13-alpine 
 
 ## [release-179] - 2026-10-05
@@ -1212,6 +1222,7 @@ this should have been released in release 45 but wasn't actually merged
 
 Initial release
 
+[release-181]: https://github.com/Crown-Commercial-Service/DataSubmissionServiceAPI/compare/release-180...release-181
 [release-180]: https://github.com/Crown-Commercial-Service/DataSubmissionServiceAPI/compare/release-179...release-180
 [release-179]: https://github.com/Crown-Commercial-Service/DataSubmissionServiceAPI/compare/release-178...release-179
 [release-178]: https://github.com/Crown-Commercial-Service/DataSubmissionServiceAPI/compare/release-177...release-178
