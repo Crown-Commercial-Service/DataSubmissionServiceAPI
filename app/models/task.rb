@@ -20,7 +20,7 @@ class Task < ApplicationRecord
   end
 
   scope :incomplete, -> { where.not(status: 'completed') }
-  # rubocop:disable Metrics/LineLength
+  # rubocop:disable Layout/LineLength
   scope :within_date_range, lambda { |date_range|
     start_date, end_date = date_range
     where("to_date(period_year || '-' || LPAD(period_month::text, 2, '0') || '-01', 'YYYY-MM-DD') BETWEEN ? AND ?", start_date, end_date)
@@ -31,7 +31,7 @@ class Task < ApplicationRecord
       .where('submissions.created_at = (SELECT MAX(submissions.created_at) FROM submissions WHERE submissions.task_id = tasks.id)')
       .where('submissions.aasm_state IN (?)', status_param)
   }
-  # rubocop:enable Metrics/LineLength
+  # rubocop:enable Layout/LineLength
 
   validates :status, presence: true
   validates :period_year, presence: true
