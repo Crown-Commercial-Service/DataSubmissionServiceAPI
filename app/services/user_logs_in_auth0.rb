@@ -13,7 +13,7 @@ class UserLogsInAuth0
       q: query,
       per_page: 5,
       sort: 'date:-1'
-    ).take(5)
+    ).take(5).map { |log| log.to_h.deep_stringify_keys }
   end
 
   private
