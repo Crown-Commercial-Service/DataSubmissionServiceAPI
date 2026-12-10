@@ -25,7 +25,6 @@ RSpec.describe UserLogsInAuth0 do
     end
 
     it 'fetches logs from Auth0 and returns string-keyed hashes' do
-      # rubocop:disable Layout/LineLength
       auth0_logs_call = stub_request(:get, %r{api/v2/logs})
                         .to_return(
                           status: 200,
@@ -38,8 +37,6 @@ RSpec.describe UserLogsInAuth0 do
                           }.to_json,
                           headers: { 'Content-Type' => 'application/json' }
                         )
-      # rubocop:enable Layout/LineLength
-
       result = subject
 
       expect(auth0_logs_call).to have_been_requested
