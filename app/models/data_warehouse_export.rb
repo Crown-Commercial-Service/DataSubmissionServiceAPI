@@ -5,12 +5,13 @@ class DataWarehouseExport < ApplicationRecord
 
   def self.generate!(reexport: false)
     new(range_from: (EARLIEST_RANGE_FROM if reexport)).tap do |export|
-      ActiveRecord::Base.transaction(isolation: :repeatable_read) do
-        files = export.generate_files
-        Export::AzureUpload.new(files).perform
-        export.save!
-        export.clear_records_from_staging_table
+      files = ActiveRecord::Base.transaction(isolation: :repeatable_read) do
+        export.generate_files
       end
+
+      Export::AzureUpload.new(files).perform
+      export.save!
+      export.clear_records_from_staging_table
     end
   end
 
