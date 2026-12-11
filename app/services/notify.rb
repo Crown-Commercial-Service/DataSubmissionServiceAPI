@@ -9,8 +9,8 @@ class Notify
     @client.send_email(
       email_address: email,
       template_id: template_id,
-      personalisation: vars,
-      reference: reference
+      personalisation: vars.transform_values { |v| v.nil? ? '' : v },
+      reference: reference.to_s
     )
   rescue Notifications::Client::RequestError => e
     Rails.logger.error "GOV.UK Notify Error: #{e.message}"

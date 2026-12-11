@@ -44,5 +44,22 @@ RSpec.describe Notify do
 
       expect(result).to eq(response)
     end
+
+    it 'coerces nil reference and nil personalisation values to empty strings' do
+      allow(client).to receive(:send_email).and_return(response)
+
+      notify.send_email(
+        template_id: 'template-id',
+        email: 'test@example.com',
+        vars: { verify_url: 'https://example.com/verify', person_name: nil }
+      )
+
+      expect(client).to have_received(:send_email).with(
+        email_address: 'test@example.com',
+        template_id: 'template-id',
+        personalisation: { verify_url: 'https://example.com/verify', person_name: '' },
+        reference: ''
+      )
+    end
   end
 end
