@@ -53,7 +53,7 @@ RSpec.describe Task::OverdueUserNotificationList do
       end
 
       it 'has a line for each user and supplier, listing the frameworks they have late tasks for' do
-        # rubocop:disable Metrics/LineLength
+        # rubocop:disable Layout/LineLength
         expect(lines.size).to eq 4
         expect(lines).to include(
           'alice@example.com,7 February 2018,Alice Example,Supplier A,January 2018,RM0001 - Framework 1,RM0002 - Framework 2'
@@ -64,7 +64,7 @@ RSpec.describe Task::OverdueUserNotificationList do
         expect(lines).to include(
           'bob@example.com,7 February 2018,Bob Example,Supplier B,January 2018,RM0001 - Framework 1,'
         )
-        # rubocop:enable Metrics/LineLength
+        # rubocop:enable Layout/LineLength
       end
 
       it 'does not include columns for unpublished frameworks' do

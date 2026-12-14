@@ -9,7 +9,7 @@ class Framework
         @ast = AST::Presenter.new(ast)
       end
 
-      # rubocop:disable Metrics/AbcSize - we need this to resemble a class
+      # rubocop:disable Metrics/AbcSize -- we need this to resemble a class
       def transpile
         # method-local bindings required for Class.new blocks
         ast = @ast
@@ -33,7 +33,7 @@ class Framework
       end
       # rubocop:enable Metrics/AbcSize
 
-      # rubocop:disable Metrics/AbcSize - we need this to resemble a class
+      # rubocop:disable Metrics/AbcSize -- we need this to resemble a class
       def entry_data_class(entry_type)
         ast = @ast
 

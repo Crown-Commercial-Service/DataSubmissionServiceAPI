@@ -5,9 +5,9 @@
 #
 class KillStuckSubmissionsJob < ApplicationJob
   def perform
-    # rubocop:disable Metrics/LineLength
-    submissions_stuck = Submission.joins(:task).where("aasm_state = 'processing' and submissions.updated_at < ? and tasks.status != 'completed'", Time.zone.now - 1.day)
-    # rubocop:enable Metrics/LineLength
+    submissions_stuck = Submission.joins(:task).where(
+      "aasm_state = 'processing' and submissions.updated_at < ? and tasks.status != 'completed'", Time.zone.now - 1.day
+    )
     submissions_stuck.each { |s| s.update!(aasm_state: :ingest_failed) } if submissions_stuck.length.positive?
   end
 end

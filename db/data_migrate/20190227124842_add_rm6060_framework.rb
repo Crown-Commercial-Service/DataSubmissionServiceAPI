@@ -9,7 +9,7 @@ rm6060 = Framework.create!(
   name: 'Vehicle Purchase'
 )
 
-# rubocop:disable Metrics/LineLength
+# rubocop:disable Layout/LineLength
 {
   1 => 'Passenger Cars (including 4x4 variants)',
   2 => 'Light to medium commercial vehicles (including car derived vans, 4x4 variants & minibuses) up to but not including 7.5 tonnes',
@@ -21,4 +21,4 @@ rm6060 = Framework.create!(
 }.each_pair do |number, description|
   rm6060.lots.create!(number: number, description: description)
 end
-# rubocop:enable Metrics/LineLength
+# rubocop:enable Layout/LineLength
