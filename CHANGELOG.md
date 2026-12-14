@@ -1,5 +1,12 @@
 # Change Log
 
+## [release-182] - 2026-12-14
+
+- NRMI-495: update auth0 logs api call
+- NRMI-499: Fix 500 error on /user_detail caused by Auth0 gem v6 typed log objects
+- NRMI-500: Fix GOV.UK Notify ValidationError when sending email verification
+- NRMI-496: Prevent PG::TRSerializationFailure and duplicate Azure uploads in DataWarehouseExport
+
 ## [release-181] - 2026-12-07
 
 - NRMI-453: Upgrade auth0@5.20.0 to auth0@6.1.0
@@ -1222,6 +1229,7 @@ this should have been released in release 45 but wasn't actually merged
 
 Initial release
 
+[release-182]: https://github.com/Crown-Commercial-Service/DataSubmissionServiceAPI/compare/release-181...release-182
 [release-181]: https://github.com/Crown-Commercial-Service/DataSubmissionServiceAPI/compare/release-180...release-181
 [release-180]: https://github.com/Crown-Commercial-Service/DataSubmissionServiceAPI/compare/release-179...release-180
 [release-179]: https://github.com/Crown-Commercial-Service/DataSubmissionServiceAPI/compare/release-178...release-179
